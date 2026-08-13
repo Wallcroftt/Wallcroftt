@@ -1,4 +1,4 @@
-# 👋 Salut, moi c'est Daniel Isaza !
+# 👋 Salut, moi c'est Daniel !
 
 ### 🚀 De la Qualité Agroalimentaire à l'Ingénierie des Données
 Titulaire d'un **Master en Analyse des risques sanitaires liés à l'alimentation**, j'ai passé des années à cartographier des processus complexes, à traquer les anomalies et à garantir des standards de qualité maximaux dans des environnements exigeants. 
@@ -47,14 +47,6 @@ Mise en place d'une infrastructure de collecte des performances sportives des co
 Optimisation et prédiction de la consommation énergétique des bâtiments non résidentiels de la ville de Seattle.
 * **Modélisation :** Nettoyage rigoureux des données (Pandas), feature engineering et entraînement d'algorithmes de régression (RandomForest, SVR) optimisés par validation croisée via **Scikit-Learn**.
 * **Packaging & API :** Conteneurisation et exposition du modèle prédictif final via le framework **BentoML** pour une mise en production immédiate.
-
----
-
-## 📊 Statistiques GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Wallcroftt&show_icons=true&theme=radical&count_private=true&hide_border=true" alt="Statistiques GitHub" width="60%"/>
-</p>
 
 ---
 
