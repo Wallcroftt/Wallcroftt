@@ -11,7 +11,6 @@ Aujourd'hui, j'applique cette rigueur scientifique au monde de la Tech. Récemme
 
 ## 🎓 Mon Parcours & Certifications
 
-* **Master's degree in Data Science** | Accréditation américaine WASC
 * **Titre Professionnel RNCP39775 (Niveau 7 / Bac+5)** | *Expert en ingénierie et science des données* (OpenClassrooms)
 * **Pédagogie par la pratique :** Plus de 1200 heures d'investissement intensif basées sur 80% de réalisations concrètes à travers 13 projets métiers clés.
 * **Cursus initial :** Master Analyse des risques sanitaires liés à l'alimentation.
